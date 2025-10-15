@@ -134,5 +134,4 @@ If this project saves you time, please consider **🌟 starring the repository**
 
 
 ### 👨‍💻 Author
-**Your Name**  
 📧 [pranshu.duneja021@gmail.com]   
